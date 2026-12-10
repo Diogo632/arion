@@ -1,0 +1,25 @@
+# segredos e dados locais do servidor
+server/.env
+server/data/
+server/.venv/
+__pycache__/
+.pytest_cache/
+
+# app mobile
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/android/
+mobile/ios/
+
+# exportação das atualizações do celular
+mobile/dist-ota/
+
+# cofre de notas criado pelo instalar.py (suas memórias)
+cofre/
+
+# segredos, em qualquer pasta
+.env
+.env.*
+!.env.example

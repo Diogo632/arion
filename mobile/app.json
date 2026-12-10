@@ -1,0 +1,99 @@
+{
+  "expo": {
+    "name": "A.RION",
+    "slug": "arion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#f8f6f1",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.arion.assistente"
+    },
+    "android": {
+      "package": "app.arion.assistente",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#f8f6f1",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ],
+      "runtimeVersion": {
+        "policy": "fingerprint"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": false,
+            "extraProguardRules": "-keep class * extends androidx.room.RoomDatabase { <init>(...); }\n-keep class androidx.work.impl.** { *; }"
+          }
+        }
+      ],
+      "expo-font",
+      "expo-background-task",
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "color": "#c96442"
+        }
+      ],
+      [
+        "expo-navigation-bar",
+        {
+          "enforceContrast": false
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "O A.RION usa o microfone para ouvir o que você fala.",
+          "recordAudioAndroid": true
+        }
+      ],
+      "expo-asset",
+      [
+        "expo-widgets",
+        {
+          "enableAndroid": true,
+          "widgets": [
+            {
+              "name": "TarefasHoje",
+              "displayName": "A.RION · Tarefas de hoje",
+              "description": "Suas tarefas de hoje e o próximo compromisso da agenda",
+              "android": {
+                "minWidth": 250,
+                "minHeight": 110,
+                "targetCellWidth": 4,
+                "targetCellHeight": 2,
+                "resizeMode": "both"
+              }
+            }
+          ]
+        }
+      ]
+    ],
+    "extra": {
+      "expo-navigation-bar": {
+        "enforceContrast": false
+      }
+    }
+  }
+}
