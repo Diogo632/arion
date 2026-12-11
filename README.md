@@ -2,7 +2,9 @@
 
 Assistente pessoal de IA em português, que roda no seu computador com as camadas gratuitas do Gemini e do Groq. A memória dele são notas em Markdown, que você pode ler e editar no [Obsidian](https://obsidian.md), e ele aprende com o seu 👍/👎.
 
-> Projeto pessoal, aberto para quem quiser testar e mexer. Cada pessoa roda a própria cópia, com as próprias chaves: não há servidor central nem conta para criar.
+> Projeto pessoal, aberto para quem quiser testar. Cada pessoa roda a própria cópia, com as próprias chaves: não há servidor central nem conta para criar.
+
+![Conversa no A.RION, tema escuro: plano de estudos de SQL montado com base nas memórias do usuário](docs/imagens/conversa-escuro.png)
 
 ## O que ele faz
 
@@ -15,6 +17,24 @@ Assistente pessoal de IA em português, que roda no seu computador com as camada
 - **Estudo:** cartões de alemão e inglês com revisão espaçada.
 - **Pensar mais:** raciocínio mais longo para perguntas difíceis; opcionalmente com o Claude Code instalado no seu PC.
 - **Celular:** app Android que funciona com o PC desligado e sincroniza depois.
+
+## Imagens
+
+As telas abaixo são de uma instalação de demonstração, com dados fictícios.
+
+| Tela inicial | Tarefas com cobrança |
+|---|---|
+| ![Tela inicial com saudação, sugestões e as tarefas de hoje](docs/imagens/inicio-claro.png) | ![Tela de tarefas: hoje, a semana e todas as tarefas que repetem](docs/imagens/tarefas.png) |
+| **Memórias** | **Pensar mais (Gemini ou Claude)** |
+| ![Painel de memórias: fatos e preferências, cada um uma nota do Obsidian](docs/imagens/memorias.png) | ![Menu do botão Pensar mais, com as opções Gemini e Claude](docs/imagens/pensar-mais.png) |
+
+No celular:
+
+<p>
+  <img src="docs/imagens/celular-inicio.png" alt="Tela inicial no celular, tema escuro" width="260">
+  &nbsp;
+  <img src="docs/imagens/celular-conversa.png" alt="Previsão do tempo pela conversa no celular, tema claro" width="260">
+</p>
 
 ```
  Navegador ou app Android
